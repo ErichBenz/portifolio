@@ -1,0 +1,74 @@
+:root {
+    --main-color: #00eeff;
+    --text-color: #ffffff;
+    --bg-color-1: #1f242d;
+    --bg-color-2: #323946;
+    --color-00: #0000001a;
+
+    --color-01: #999999;
+    --color-02: #009539;
+    --color-03: #7950f2;
+    --color-04: #c00000;
+    --color-05: #232323;
+ }
+
+ .about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    background-color: var(--bg-color-2);
+}
+
+.about-img img {
+    width: 25vw;
+    border: 2px solid var(--main-color);
+    border-radius: 50%;
+    box-shadow: 0 0 25px var(--main-color);
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+.about-img img:hover {
+    box-shadow: 0 0 25px var(--main-color),
+                0 0 35px var(--main-color),
+                0 0 45px var(--main-color);
+}
+
+.heading {
+    font-size: 7rem;
+    margin-bottom: 2rem;
+}
+
+.about-content {
+    padding: 0 4rem;
+}
+
+.about-content h3 {
+    font-size: 3.4rem;
+}
+
+.about-content p {
+    font-size: 1.6rem;
+    margin: 2rem 0 3rem;
+    line-height: 22px;
+}
+
+.about-content .txt-complementar {
+    color: white;
+}
+
+.about-content .btn-text {
+    background-color: var(--main-color);
+    color: var(--text-color);
+    padding: 10px 26px;
+    border: none;
+    border-radius: 40px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.about-content #more-text {
+    display: none;
+    color: white;
+}

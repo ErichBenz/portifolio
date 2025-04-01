@@ -1,0 +1,59 @@
+:root {
+    --main-color: #00eeff;
+    --text-color: #ffffff;
+    --bg-color-1: #1f242d;
+    --bg-color-2: #323946;
+    --color-00: #0000001a;
+
+    --color-01: #999999;
+    --color-02: #009539;
+    --color-03: #7950f2;
+    --color-04: #c00000;
+    --color-05: #232323;
+ }
+
+.footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    padding: 40px 0;
+    background-color: var(--bg-color-2);
+}
+
+.footer .social {
+    text-align: center;
+    padding-bottom: 25px;
+    color: var(--main-color);
+}
+
+.footer .social a {
+    color: var(--main-color);
+    font-size: 25px;
+    border: 2px solid var(--main-color);
+    width: 42px;
+    height: 42px;
+    line-height: 39px;
+    display: inline-block;
+    text-align: center;
+    border-radius: 50%;
+    margin: 0 10px;
+    transition: 0.3s ease;
+}
+
+.footer .social a:hover {
+    transform: scale(1.2) translateY(-10px);
+    background-color: var(--main-color);
+    color: var(--bg-color);
+    box-shadow: 0 0 25px var(--main-color);
+}
+
+.footer .social a i {
+    margin: 20px 0 0 0;
+}
+
+.footer .copyright {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 16px;
+    color: var(--text-color);
+}

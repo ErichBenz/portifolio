@@ -1,0 +1,34 @@
+{
+  "translation": {
+      "Início": "मुख्य पृष्ठ",
+      "Sobre": "के बारे में",
+      "Serviços": "सेवाएँ",
+      "Contato": "संपर्क",
+      "Olá, sou": "नमस्ते, मैं हूँ",
+      "e sou": "और मैं हूँ",
+      "Olá, sou Erich Benz, um Desenvolvedor Web disposto a criar experiências digitais incríveis. Com uma base sólida em HTML, CSS, JavaScript e React, e em busca de um aprendizado mais profundo em Node.js. Busco desafios que me permitam combinar design, usabilidade e performance.": "नमस्ते, मैं हूँ एरिच बेन्ज़, एक वेब डेवलपर, जो शानदार डिजिटल अनुभव बनाने के लिए प्रतिबद्ध हूँ। मेरे पास HTML, CSS, JavaScript और React में मजबूत आधार है, और मैं Node.js में गहरी जानकारी प्राप्त करने की कोशिश कर रहा हूँ। मैं ऐसे चुनौतीपूर्ण कार्यों की तलाश कर रहा हूँ जो डिजाइन, उपयोगिता और प्रदर्शन को मिलाने की अनुमति दें।",
+      "Download CV": "सीवी डाउनलोड करें",
+      "Mim": "मुझे",
+      "Desenvolvedor Front-end": "फ्रंट-एंड डेवलपर",
+      "Sou Erich Benz, Desenvolvedor Front-end, focado em criar sites e aplicativos rápidos, responsivos e de fácil navegação. Utilizo HTML, CSS, JavaScript e React para transformar ideias em experiências digitais intuitivas. Buscando sempre aprender e aprimorar minhas habilidades para entregar aplicações rápidas e eficientes.": "मैं एरिच बेन्ज़, एक फ्रंट-एंड डेवलपर, जो तेज़, प्रतिक्रियाशील और आसान नेविगेशन वाली वेबसाइट्स और ऐप्लिकेशन्स बनाने पर केंद्रित हूं। मैं HTML, CSS, JavaScript और React का उपयोग करके विचारों को सहज डिजिटल अनुभवों में बदलता हूँ। मैं हमेशा अपनी क्षमताओं को सुधारने के लिए सीखने और सुधारने की कोशिश करता हूँ ताकि तेज और प्रभावी एप्लिकेशन दे सकूं।",
+      "Cada projeto é uma oportunidade de aprender, inovar e buscar soluções criativas para os desafios que surgem no caminho. Além de escrever código eficiente e limpo, me preocupo com o desempenho, acessibilidade e responsividade, para que o site ou aplicação seja uma experiência consistente em todos os dispositivos.": "प्रत्येक प्रोजेक्ट सीखने, नवाचार करने और रास्ते में आने वाली चुनौतियों के लिए रचनात्मक समाधान खोजने का एक अवसर है। प्रभावी और स्वच्छ कोड लिखने के अलावा, मैं प्रदर्शन, पहुंच और प्रतिक्रियाशीलता के बारे में चिंतित हूं, ताकि वेबसाइट या ऐप्लिकेशन सभी उपकरणों पर एक सुसंगत अनुभव प्रदान कर सके।",
+      "Meus": "मेरे",
+      "Desenvolvedor Web": "वेब डेवलपर",
+      "Desde os primeiros passos no desenvolvimento web, descobri o poder de criar algo do zero e dar vida a experiências digitais incríveis. Hoje, utilizo HTML, CSS, JavaScript e React para construir aplicações intuitivas e eficientes. Meu objetivo é sempre entregar produtos que não apenas funcionem bem, mas que também sejam acessíveis e visualmente impactantes.": "वेब विकास में अपने पहले कदम से, मैंने कुछ शून्य से बनाने की शक्ति को महसूस किया और अद्भुत डिजिटल अनुभवों को जीवंत किया। आज, मैं HTML, CSS, JavaScript और React का उपयोग करके सहज और प्रभावी एप्लिकेशन बनाता हूँ। मेरा उद्देश्य हमेशा ऐसे उत्पाद देना है जो न केवल अच्छे तरीके से काम करें, बल्कि वे उपयोगकर्ता के लिए सुलभ और दृश्य रूप से आकर्षक भी हों।",
+      "Desenvolvedor Front": "फ्रंट-एंड डेवलपर",
+      "Utilizo HTML, CSS, JavaScript e React para construir experiências web dinâmicas, responsivas e acessíveis. Para mim, cada projeto é uma oportunidade de resolver problemas de forma criativa, sempre garantindo a melhor experiência possível para o usuário. Acredito que o design e a funcionalidade devem caminhar juntos.": "मैं HTML, CSS, JavaScript और React का उपयोग करके गतिशील, प्रतिक्रियाशील और सुलभ वेब अनुभव बनाता हूँ। मेरे लिए, प्रत्येक प्रोजेक्ट एक समस्या को रचनात्मक रूप से हल करने का अवसर है, हमेशा उपयोगकर्ता के लिए सर्वोत्तम अनुभव सुनिश्चित करता हूँ। मुझे विश्वास है कि डिज़ाइन और कार्यक्षमता को एक साथ चलना चाहिए।",
+      "Desenvolvedor Mobile": "मोबाइल डेवलपर",
+      "Sou um Desenvolvedor Mobile focado em criar aplicativos nativos e híbridos que fornecem uma experiência incrível aos usuários. Utilizo React Native, JavaScript, CSS e outras tecnologias modernas para construir aplicativos rápidos, responsivos e otimizados para diferentes dispositivos e plataformas.": "मैं एक मोबाइल डेवलपर हूं, जो उपयोगकर्ताओं को एक अद्भुत अनुभव प्रदान करने वाले मूल और हाइब्रिड ऐप्लिकेशन्स बनाने पर केंद्रित हूं। मैं React Native, JavaScript, CSS और अन्य आधुनिक तकनीकों का उपयोग करके तेज, प्रतिक्रियाशील और विभिन्न उपकरणों और प्लेटफ़ॉर्मों के लिए अनुकूलित ऐप्लिकेशन्स बनाता हूं।",
+      "Todos os direitos Reservados": "सर्वाधिकार सुरक्षित",
+      "Baixar Cv": "सीवी डाउनलोड करें",
+      "button": {
+          "Ler Menos": "कम पढ़ें",
+          "Ler Mais": "और पढ़ें"
+      },
+      "typed": {
+          "Desenvolvedor Full-Stack": "पूर्ण-स्टैक डेवलपर",
+          "Desenvolvedor Mobile": "मोबाइल डेवलपर",
+          "Desenvolvedor Web": "वेब डेवलपर"
+      }
+  }
+}

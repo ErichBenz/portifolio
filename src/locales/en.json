@@ -1,0 +1,58 @@
+{
+    "translation": {
+
+        "Início": "Home",
+
+        "Sobre": "About",
+
+        "Serviços": "Services",
+
+        "Contato": "Contact",
+
+        "Olá, sou": "Hello, I'm",
+
+        "e sou": "And I'm",
+
+        "Olá, sou Erich Benz, um Desenvolvedor Web disposto a criar experiências digitais incríveis. Com uma base sólida em HTML, CSS, JavaScript e React, e em busca de um aprendizado mais profundo em Node.js. Busco desafios que me permitam combinar design, usabilidade e performance.": "Hello, I am Erich Benz, a Web Developer eager to create amazing digital experiences. With a solid foundation in HTML, CSS, JavaScript, and React, and seeking a deeper learning experience in Node.js. I am looking for challenges that allow me to combine design, usability, and performance.",
+
+        "Download CV": "Download CV",
+
+        "Mim": "Me",
+
+        "Desenvolvedor Front-end": "Front-end Developer",
+
+        "Sou Erich Benz, Desenvolvedor Front-end, focado em criar sites e aplicativos rápidos, responsivos e de fácil navegação. Utilizo HTML, CSS, JavaScript e React para transformar ideias em experiências digitais intuitivas. Buscando sempre aprender e aprimorar minhas habilidades para entregar aplicações rápidas e eficientes.": "I'm Erich Benz, a front-end developer focused on building fast, responsive, and easy-to-navigate websites and apps. I use HTML, CSS, JavaScript, and React to turn ideas into intuitive digital experiences. I'm always looking to learn and improve my skills to deliver fast and efficient apps.",
+
+        "Cada projeto é uma oportunidade de aprender, inovar e buscar soluções criativas para os desafios que surgem no caminho. Além de escrever código eficiente e limpo, me preocupo com o desempenho, acessibilidade e responsividade, para que o site ou aplicação seja uma experiência consistente em todos os dispositivos.": "Each project is an opportunity to learn, innovate and seek creative solutions to the challenges that arise along the way. In addition to writing efficient and clean code, I care about performance, accessibility and responsiveness, so that the website or application is a consistent experience across all devices.",
+
+        "Meus": "My",
+
+        "Desenvolvedor Web": "Web Developer",
+
+        "Desde os primeiros passos no desenvolvimento web, descobri o poder de criar algo do zero e dar vida a experiências digitais incríveis. Hoje, utilizo HTML, CSS, JavaScript e React para construir aplicações intuitivas e eficientes. Meu objetivo é sempre entregar produtos que não apenas funcionem bem, mas que também sejam acessíveis e visualmente impactantes.": "Since my early days in web development, I’ve discovered the power of creating something from scratch and bringing amazing digital experiences to life. Today, I use HTML, CSS, JavaScript, and React to build intuitive and efficient applications. My goal is to always deliver products that not only work well, but are also accessible and visually impactful.",
+
+        "Desenvolvedor Front": "Front Developer",
+
+        "Utilizo HTML, CSS, JavaScript e React para construir experiências web dinâmicas, responsivas e acessíveis. Para mim, cada projeto é uma oportunidade de resolver problemas de forma criativa, sempre garantindo a melhor experiência possível para o usuário. Acredito que o design e a funcionalidade devem caminhar juntos.": "I use HTML, CSS, JavaScript, and React to build dynamic, responsive, and accessible web experiences. For me, each project is an opportunity to solve problems creatively while always ensuring the best possible experience for the user. I believe that design and functionality should go hand in hand.",
+
+        "Desenvolvedor Mobile": "Mobile Developer",
+
+        "Sou um Desenvolvedor Mobile focado em criar aplicativos nativos e híbridos que fornecem uma experiência incrível aos usuários. Utilizo React Native, JavaScript, CSS e outras tecnologias modernas para construir aplicativos rápidos, responsivos e otimizados para diferentes dispositivos e plataformas.": "I'm a Mobile Developer focused on building native and hybrid apps that provide an amazing user experience. I use React Native, JavaScript, CSS, and other modern technologies to build fast, responsive, and optimized apps for different devices and platforms.",
+
+        "Todos os direitos Reservados": "All rights reserved",
+
+        "Baixar Cv": "Download Cv",
+
+        "button" : {
+            "Ler Menos": "Read Less",
+            "Ler Mais": "Read More"
+        },
+
+        "typed": {
+            "Desenvolvedor Full-Stack": "Full-Stack Developer",
+            "Desenvolvedor Mobile": "Mobile Developer",
+            "Desenvolvedor Web": "Web Developer"
+        }
+
+    }
+}

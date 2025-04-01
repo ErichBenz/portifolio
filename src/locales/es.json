@@ -1,0 +1,55 @@
+{
+    "translation": {
+
+        "Início": "Comenzar",
+
+        "Sobre": "En",
+
+        "Serviços": "Servicios",
+
+        "Contato": "Contacto",
+
+        "Olá, sou": "Hola soy yo",
+
+        "e sou": "y yo soy",
+
+        "Olá, sou Erich Benz, um Desenvolvedor Web disposto a criar experiências digitais incríveis. Com uma base sólida em HTML, CSS, JavaScript e React, e em busca de um aprendizado mais profundo em Node.js. Busco desafios que me permitam combinar design, usabilidade e performance.": "Hola, soy Erich Benz, un desarrollador web dispuesto a crear experiencias digitales increíbles. Con una base sólida en HTML, CSS, JavaScript y React, y buscando un aprendizaje más profundo en Node.js. Busco desafíos que me permitan combinar diseño, usabilidad y rendimiento.",
+
+        "Baixar Cv": "Descargar CV",
+
+        "Mim": "A mí",
+
+        "Desenvolvedor Front-end": "Desarrollador front-end",
+
+        "Sou Erich Benz, Desenvolvedor Front-end, focado em criar sites e aplicativos rápidos, responsivos e de fácil navegação. Utilizo HTML, CSS, JavaScript e React para transformar ideias em experiências digitais intuitivas. Buscando sempre aprender e aprimorar minhas habilidades para entregar aplicações rápidas e eficientes.": "Soy Erich Benz, desarrollador front-end, enfocado en crear sitios web y aplicaciones rápidos, receptivos y fáciles de navegar. Utilizo HTML, CSS, JavaScript y React para transformar ideas en experiencias digitales intuitivas. Siempre buscando aprender y mejorar mis habilidades para entregar aplicaciones rápidas y eficientes.",
+
+        "Cada projeto é uma oportunidade de aprender, inovar e buscar soluções criativas para os desafios que surgem no caminho. Além de escrever código eficiente e limpo, me preocupo com o desempenho, acessibilidade e responsividade, para que o site ou aplicação seja uma experiência consistente em todos os dispositivos.": "Cada proyecto es una oportunidad para aprender, innovar y buscar soluciones creativas a los retos que surgen en el camino. Además de escribir código limpio y eficiente, me preocupo por el rendimiento, la accesibilidad y la capacidad de respuesta, para que el sitio web o la aplicación sean una experiencia consistente en todos los dispositivos.",
+
+        "Meus": "Mi",
+
+        "Desenvolvedor Web": "Desarrollador web",
+
+        "Desde os primeiros passos no desenvolvimento web, descobri o poder de criar algo do zero e dar vida a experiências digitais incríveis. Hoje, utilizo HTML, CSS, JavaScript e React para construir aplicações intuitivas e eficientes. Meu objetivo é sempre entregar produtos que não apenas funcionem bem, mas que também sejam acessíveis e visualmente impactantes.": "Desde mis primeros pasos en el desarrollo web, descubrí el poder de crear algo desde cero y dar vida a increíbles experiencias digitales. Hoy en día, uso HTML, CSS, JavaScript y React para crear aplicaciones intuitivas y eficientes. Mi objetivo es siempre ofrecer productos que no sólo funcionen bien, sino que también sean asequibles y visualmente impactantes.",
+
+        "Desenvolvedor Front": "Desarrollador Front",
+
+        "Utilizo HTML, CSS, JavaScript e React para construir experiências web dinâmicas, responsivas e acessíveis. Para mim, cada projeto é uma oportunidade de resolver problemas de forma criativa, sempre garantindo a melhor experiência possível para o usuário. Acredito que o design e a funcionalidade devem caminhar juntos.": "I use HTML, CSS, JavaScript, and React to build dynamic, responsive, and accessible web experiences. For me, each project is an opportunity to solve problems creatively while always ensuring the best possible experience for the user. I believe that design and functionality should go hand in hand.",
+
+        "Desenvolvedor Mobile": "Desarrollador front-end",
+
+        "Sou um Desenvolvedor Mobile focado em criar aplicativos nativos e híbridos que fornecem uma experiência incrível aos usuários. Utilizo React Native, JavaScript, CSS e outras tecnologias modernas para construir aplicativos rápidos, responsivos e otimizados para diferentes dispositivos e plataformas.": "Soy un desarrollador móvil enfocado en crear aplicaciones nativas e híbridas que brinden una increíble experiencia de usuario. Utilizo React Native, JavaScript, CSS y otras tecnologías modernas para crear aplicaciones rápidas, receptivas y optimizadas para diferentes dispositivos y plataformas.",
+
+        "Todos os direitos Reservados": "Reservados todos los derechos",
+
+        "button" : {
+            "Ler Menos": "Leer menos",
+            "Ler Mais": "Leer más"
+        },
+
+        "typed": {
+            "Desenvolvedor Full-Stack": "Desarrollador Full-Stack",
+            "Desenvolvedor Mobile": "Desarrollador móvil",
+            "Desenvolvedor Web": "Desarrollador web"
+        }
+    }
+}

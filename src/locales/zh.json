@@ -1,0 +1,35 @@
+{
+    "translation": {
+      "Início": "首页",
+      "Sobre": "关于",
+      "Serviços": "服务",
+      "Contato": "联系",
+      "Olá, sou": "你好，我是",
+      "e sou": "我是",
+      "Olá, sou Erich Benz, um Desenvolvedor Web disposto a criar experiências digitais incríveis. Com uma base sólida em HTML, CSS, JavaScript e React, e em busca de um aprendizado mais profundo em Node.js. Busco desafios que me permitam combinar design, usabilidade e performance.": "你好，我是Erich Benz，一名网页开发者，致力于创造令人惊叹的数字体验。我在HTML、CSS、JavaScript和React方面有扎实的基础，并正在寻求更深入的Node.js学习。我寻找能够将设计、可用性和性能结合的挑战。",
+      "Download CV": "下载简历",
+      "Mim": "我",
+      "Desenvolvedor Front-end": "前端开发者",
+      "Sou Erich Benz, Desenvolvedor Front-end, focado em criar sites e aplicativos rápidos, responsivos e de fácil navegação. Utilizo HTML, CSS, JavaScript e React para transformar ideias em experiências digitais intuitivas. Buscando sempre aprender e aprimorar minhas habilidades para entregar aplicações rápidas e eficientes.": "我是 Erich Benz，一名前端开发者，专注于创建快速、响应迅速且易于导航的网站和应用程序。我使用 HTML、CSS、JavaScript 和 React 将想法转化为直观的数字体验。我不断学习和提高自己的技能，以提供快速且高效的应用。",
+      "Cada projeto é uma oportunidade de aprender, inovar e buscar soluções criativas para os desafios que surgem no caminho. Além de escrever código eficiente e limpo, me preocupo com o desempenho, acessibilidade e responsividade, para que o site ou aplicação seja uma experiência consistente em todos os dispositivos.": "每个项目都是一个学习、创新和寻找创造性解决方案的机会。在编写高效、简洁的代码的同时，我还关注性能、可访问性和响应性，以确保网站或应用程序在所有设备上都能提供一致的体验。",
+      "Meus": "我的",
+      "Desenvolvedor Web": "Web开发者",
+      "Desde os primeiros passos no desenvolvimento web, descobri o poder de criar algo do zero e dar vida a experiências digitais incríveis. Hoje, utilizo HTML, CSS, JavaScript e React para construir aplicações intuitivas e eficientes. Meu objetivo é sempre entregar produtos que não apenas funcionem bem, mas que também sejam acessíveis e visualmente impactantes.": "从我开始进行 Web 开发的第一步起，我就发现了从零开始创建一些东西并赋予其生命的力量。如今，我使用 HTML、CSS、JavaScript 和 React 构建直观且高效的应用程序。我的目标始终是交付不仅功能良好，而且在视觉上也有冲击力且易于访问的产品。",
+      "Desenvolvedor Front": "前端开发者",
+      "Utilizo HTML, CSS, JavaScript e React para construir experiências web dinâmicas, responsivas e acessíveis. Para mim, cada projeto é uma oportunidade de resolver problemas de forma criativa, sempre garantindo a melhor experiência possível para o usuário. Acredito que o design e a funcionalidade devem caminhar juntos.": "我使用 HTML、CSS、JavaScript 和 React 来构建动态、响应迅速且可访问的 Web 体验。对我来说，每个项目都是一个以创造性方式解决问题的机会，同时确保为用户提供最佳的体验。我相信设计和功能应该齐头并进。",
+      "Desenvolvedor Mobile": "移动开发者",
+      "Sou um Desenvolvedor Mobile focado em criar aplicativos nativos e híbridos que fornecem uma experiência incrível aos usuários. Utilizo React Native, JavaScript, CSS e outras tecnologias modernas para construir aplicativos rápidos, responsivos e otimizados para diferentes dispositivos e plataformas.": "我是一名专注于创建原生和混合应用程序的移动开发者，致力于为用户提供卓越的体验。我使用 React Native、JavaScript、CSS 和其他现代技术来构建快速、响应迅速且针对不同设备和平台优化的应用程序。",
+      "Todos os direitos Reservados": "版权所有",
+      "Baixar Cv": "下载简历",
+      "button": {
+        "Ler Menos": "阅读更多",
+        "Ler Mais": "阅读较少"
+      },
+      "typed": {
+        "Desenvolvedor Full-Stack": "全栈开发者",
+        "Desenvolvedor Mobile": "移动开发者",
+        "Desenvolvedor Web": "Web开发者"
+      }
+    }
+  }
+  

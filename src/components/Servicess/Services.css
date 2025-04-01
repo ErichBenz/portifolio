@@ -1,0 +1,62 @@
+:root {
+    --main-color: #00eeff;
+    --text-color: #ffffff;
+    --bg-color-1: #1f242d;
+    --bg-color-2: #323946;
+    --color-00: #0000001a;
+
+    --color-01: #999999;
+    --color-02: #009539;
+    --color-03: #7950f2;
+    --color-04: #c00000;
+    --color-05: #232323;
+ }
+
+ .services h2 {
+    margin-bottom: 5rem;
+    text-align: center;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 2.6rem;
+}
+
+.services-container .services-box {
+    flex: 1 1 30rem;
+    background-color: var(--bg-color-2);
+    padding: 6rem 2rem 6rem;
+    border-radius: 2rem;
+    height: 450px;
+    text-align: center;
+    border: 0.3rem solid var(--bg-color-2);
+    opacity: 0;
+    transform: translateX(-800px);
+    will-change: transform, opacity;
+    transition: 1s ease-in-out;
+}
+
+.services-container .services-box:hover {
+    border-color: var(--main-color);
+    transform: scale(1.02);
+}
+
+.services-box i {
+    font-size: 7rem;
+    color: var(--main-color);
+}
+
+.services-box h3 {
+    font-size: 2.6rem;
+    margin-top: 15px;
+}
+
+.services-box p {
+    font-size: 1.6rem;
+    margin: 1rem 0 3rem;
+    line-height: 22px;
+}
